@@ -23,16 +23,16 @@ VALUES
 INSERT INTO FORNECEDORES
 (CNPJ, EMAIL, NOME, TELEFONE, CIDADE)
 VALUES
-('13.345.678/0001-90', 'contato@aco.com', 'Aço Brasil', '1933332222', 'Campinas'),
-('94.765.432/0001-10', 'contato@pecas.com', 'Peças Industrial', '1933334444', 'Sumaré'),
-('19.111.111/0001-11', 'contato@metal.com', 'Metalúrgica Central', '1933331111', 'Campinas'),
-('26.222.222/0001-22', 'vendas@ferro.com', 'Ferro Forte', '1933332223', 'Valinhos'),
-('35.333.333/0001-33', 'contato@eletrica.com', 'Elétrica Brasil', '1933333334', 'Paulínia'),
-('48.444.444/0001-44', 'vendas@oleo.com', 'Óleos Industriais', '1933334445', 'Hortolândia'),
-('54.555.555/0001-55', 'contato@protecao.com', 'Proteção Total', '1933335556', 'Americana'),
-('67.666.666/0001-66', 'vendas@abrasivos.com', 'Abrasivos Brasil', '1933336667', 'Sumaré'),
-('74.777.777/0001-77', 'contato@industrial.com', 'Suprimentos Industriais', '1933337778', 'Campinas'),
-('84.888.888/0001-88', 'vendas@ferramentas.com', 'Ferramentas União', '1933338889', 'Valinhos');
+('14.345.678/0001-90', 'contato@aco.com', 'Aço Brasil', '1933332222', 'Campinas'),
+('95.765.432/0001-10', 'contato@pecas.com', 'Peças Industrial', '1933334444', 'Sumaré'),
+('10.111.111/0001-11', 'contato@metal.com', 'Metalúrgica Central', '1933331111', 'Campinas'),
+('27.222.222/0001-22', 'vendas@ferro.com', 'Ferro Forte', '1933332223', 'Valinhos'),
+('36.333.333/0001-33', 'contato@eletrica.com', 'Elétrica Brasil', '1933333334', 'Paulínia'),
+('47.444.444/0001-44', 'vendas@oleo.com', 'Óleos Industriais', '1933334445', 'Hortolândia'),
+('53.555.555/0001-55', 'contato@protecao.com', 'Proteção Total', '1933335556', 'Americana'),
+('68.666.666/0001-66', 'vendas@abrasivos.com', 'Abrasivos Brasil', '1933336667', 'Sumaré'),
+('75.777.777/0001-77', 'contato@industrial.com', 'Suprimentos Industriais', '1933337778', 'Campinas'),
+('85.888.888/0001-88', 'vendas@ferramentas.com', 'Ferramentas União', '1933338889', 'Valinhos');
 
 -- 3. CADASTRAR ESTOQUE
 
@@ -56,16 +56,16 @@ VALUES
 INSERT INTO SETOR
 (CODIGO, NOME, STATUS, LOCALIZACAO, RESPONSAVEL)
 VALUES
-('S011', 'Usinagem', 'disponivel', 'Galpão A', 'Carlos'),
-('S022', 'Montagem', 'disponivel', 'Galpão B', 'João'),
-('S033', 'Manutenção', 'disponivel', 'Galpão C', 'Pedro'),
-('S044', 'Expedição', 'disponivel', 'Galpão D', 'Ana'),
-('S055', 'Produção', 'disponivel', 'Galpão A', 'Lucas'),
-('S066', 'Qualidade', 'disponivel', 'Galpão B', 'Mariana'),
-('S077', 'Segurança', 'disponivel', 'Galpão C', 'Roberto'),
-('S088', 'Logística', 'disponivel', 'Galpão D', 'Fernanda'),
-('S099', 'Almoxarifado', 'disponivel', 'Galpão A', 'Ricardo'),
-('S100', 'Compras', 'disponivel', 'Galpão D', 'Juliana');
+('S012', 'Usinagem', 'disponivel', 'Galpão A', 'Carlos'),
+('S023', 'Montagem', 'disponivel', 'Galpão B', 'João'),
+('S034', 'Manutenção', 'disponivel', 'Galpão C', 'Pedro'),
+('S045', 'Expedição', 'disponivel', 'Galpão D', 'Ana'),
+('S056', 'Produção', 'disponivel', 'Galpão A', 'Lucas'),
+('S067', 'Qualidade', 'disponivel', 'Galpão B', 'Mariana'),
+('S078', 'Segurança', 'disponivel', 'Galpão C', 'Roberto'),
+('S089', 'Logística', 'disponivel', 'Galpão D', 'Fernanda'),
+('S091', 'Almoxarifado', 'disponivel', 'Galpão A', 'Ricardo'),
+('S103', 'Compras', 'disponivel', 'Galpão D', 'Juliana');
 
 -- 5. RELACIONAR MATERIAIS E FORNECEDORES
 
@@ -311,7 +311,7 @@ WHERE PRATELEIRA = 'A01';
 COMMIT;
 
 
--- 18. CRIAR ÍNDICE
+-- 17. CRIAR ÍNDICE
 
 DROP INDEX idx_mov_data ON MOVIMENTACOES;
 
@@ -323,7 +323,7 @@ SELECT *
 FROM MOVIMENTACOES
 WHERE DATA_MOVIMENTACAO >= '2026-11-01';
 
--- 19. CONSULTAR TABELAS
+-- 18. CONSULTAR TABELAS
 
 SELECT * FROM MATERIAIS;
 SELECT * FROM FORNECEDORES;
@@ -334,7 +334,7 @@ SELECT * FROM PRECISA;
 SELECT * FROM FORNECE;
 SELECT * FROM ENVOLVE;
 
--- 20. CONSULTAR VIEWS
+-- 19. CONSULTAR VIEWS
 
 SELECT * FROM vw_relatorio_movimentacoes;
 
