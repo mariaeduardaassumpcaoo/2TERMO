@@ -1,4 +1,19 @@
-const { carregarDados } = require("./aula1");
+const fs = require('node:fs');
+const path = require('node:path');
+const { salvarMaquinas } = require('./aula4')
+
+const lista = path.join(__dirname, 'maquinas.json');
+
+function carregarDados() {
+    if (!fs.existsSync(lista)) {
+        return []
+    }
+    const texto = fs.readFileSync(lista, 'utf-8');
+    if (!texto.trim()) {
+        return [];
+    }
+    return JSON.parse(texto);
+}
 
     function adicionarMaquinaComValidacao(novaMaquina) {
         const maquinas = carregarDados;
@@ -18,3 +33,6 @@ const { carregarDados } = require("./aula1");
     // Teste de gravação
     adicionarMaquinaComValidacao({id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"}); //Deve falhar
     adicionarMaquinaComValidacao({id: 5, nome: "Guilhotina Hidraulica", setor: "Corte", status: "operacional"}); //Deve salvar
+
+// Chamar a função:
+salvarMaquinas(dadosIniciais);
