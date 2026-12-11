@@ -14,9 +14,9 @@ function salvarmaquinas(maquinas) {
 const dadosIniciais = [
     {id: 1, nome: "Torno CNC", setor: "Usinagem", status:"operacional"},
     {id: 2, nome: "Fresadora Ferramenteira", setor: "Usinagem", status:"manutencao"},
-    {id: 3, nome: "prensa 50T", setor: "Estamparia", status:"operacional"}
+    {id: 3, nome: "prensa 50T", setor: "Estamparia", status:"operacional"} // Cadastra uma máquina com ID 3
 ]
 
 // Chamar a função:
-salvarmaquinas(dadosIniciais);
+salvarmaquinas(dadosIniciais); // Envia a lista inicial para ser salva no arquivo
 }

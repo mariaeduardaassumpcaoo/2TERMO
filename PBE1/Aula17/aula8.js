@@ -21,11 +21,11 @@ function removerMaquina(id) {
 
     if(indice === -1) {
         console.warn(`[AVISO] Nenhuma maquina encontrada com o ID ${id}. Nada a ser removido`)
-     return false;
+     return false; // Encerra a função sem excluir nada
     }
 
 // Remove 1 item a partir do indice encontrado
-const [maquinaRemovida] = maquinas.splice(indice, 1);
+const [maquinaRemovida] = maquinas.splice(indice, 1); // Remove a máquina encontrada e guarda seus dados
 
 salvarMaquinas(maquinas);
 console.log(`[SUCESSO] Maquina '${maquinaRemovida.nome}' (ID: ${maquinaRemovida.id}) foi excluida`);
